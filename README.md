@@ -254,7 +254,7 @@ Forward GuardDuty findings to Splunk or ELK for SIEM correlation
 <h2>Conclusion</h2>
 
 This project provided experience building, attacking, and monitoring a cloud environment using AWS GuardDuty.
-Through simulated adversarial activity — from port scans to reverse shells — I validated how GuardDuty captures, classifies, and prioritizes threats.
+Through simulated adversarial activity, from port scans to reverse shells, I validated how GuardDuty captures, classifies, and prioritizes threats.
 
 This lab significantly strengthened my understanding of:
 
